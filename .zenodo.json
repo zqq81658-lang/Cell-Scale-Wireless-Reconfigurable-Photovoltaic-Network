@@ -1,0 +1,35 @@
+{
+  "title": "Simulation code and derived data for \"Cell-Scale Wireless Reconfigurable Photovoltaic Network for Energy Autonomy Based on Consensus-Q-Learning Joint Optimization\"",
+  "creators": [
+    {
+      "name": "Zhu, Qianqian"
+    },
+    {
+      "name": "Wang, Ding"
+    },
+    {
+      "name": "Liu, Yufeng"
+    },
+    {
+      "name": "Sun, Shan"
+    },
+    {
+      "name": "Liu, Fuyong"
+    }
+  ],
+  "description": "Simulation code and derived experimental data accompanying the manuscript entitled \"Cell-Scale Wireless Reconfigurable Photovoltaic Network for Energy Autonomy Based on Consensus-Q-Learning Joint Optimization\". This repository contains simulation programs, figure-generation scripts, ablation experiments, derived numerical results, and instructions for reproducing the simulation experiments.",
+  "upload_type": "software",
+  "version": "1.0",
+  "language": "eng",
+  "keywords": [
+    "photovoltaic reconfiguration",
+    "wireless power transfer",
+    "energy autonomy",
+    "constrained Dec-POMDP",
+    "Q-learning",
+    "simulation code"
+  ],
+ "access_right": "open",
+  "license": "cc-by-4.0"
+}
+  
